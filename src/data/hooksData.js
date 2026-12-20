@@ -384,7 +384,7 @@ export const hooksData = [
                     return longestName;
                   };
 
-                  const getLongestName = useMemo(() => findLongestName(data), [toggle]);
+                  const getLongestName = useMemo(() => findLongestName(data), [data]);
 
                   return (
                     <Box>
