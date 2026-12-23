@@ -16,7 +16,7 @@ const UseLayouEffectHook = () => {
     <Box>
       <input
         ref={inputRef}
-        value="ABHIJEET"
+        value="REACT"
         style={{ width: 400, height: 60 }}
       />
     </Box>

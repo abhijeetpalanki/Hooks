@@ -6,7 +6,7 @@ const CallbackChild = ({ returnComment }) => {
     console.log("FUNCTION WAS CALLED");
   }, [returnComment]);
 
-  return <Box>{returnComment("Abhijeet")}</Box>;
+  return <Box>{returnComment("React")}</Box>;
 };
 
 export default CallbackChild;

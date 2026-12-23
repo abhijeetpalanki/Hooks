@@ -202,7 +202,7 @@ export const hooksData = [
                     <Box>
                       <input
                         ref={inputRef}
-                        value="ABHIJEET"
+                        value="REACT"
                         style={{ width: 400, height: 60 }}
                       />
                     </Box>
@@ -461,7 +461,7 @@ export const hooksData = [
                     console.log("FUNCTION WAS CALLED");
                   }, [returnComment]);
 
-                  return <Box>{returnComment("Abhijeet")}</Box>;
+                  return <Box>{returnComment("React")}</Box>;
                 };
 
                 export default CallbackChild;
